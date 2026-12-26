@@ -1,0 +1,334 @@
+<mxfile host="Electron" scale="1" border="0">
+  <diagram name="Страница-1" id="lSp7vVBQkSv6PugZIs0u">
+    <mxGraphModel dx="2314" dy="1625" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CVAronCB6-8jnzB8OmNM-1" connectable="0" parent="1" style="group;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="-340" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-2" parent="CVAronCB6-8jnzB8OmNM-1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;swimlaneLine=1;verticalAlign=middle;textDirection=vertical-lr;" value="D1" vertex="1">
+          <mxGeometry height="60" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-3" parent="CVAronCB6-8jnzB8OmNM-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Пользователи&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-4" connectable="0" parent="1" style="group;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="-190" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-5" parent="CVAronCB6-8jnzB8OmNM-4" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;swimlaneLine=1;verticalAlign=middle;textDirection=vertical-lr;" value="D2" vertex="1">
+          <mxGeometry height="60" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-6" parent="CVAronCB6-8jnzB8OmNM-4" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Аудиозаписи&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-7" connectable="0" parent="1" style="group;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-8" parent="CVAronCB6-8jnzB8OmNM-7" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;swimlaneLine=1;verticalAlign=middle;textDirection=vertical-lr;" value="D3" vertex="1">
+          <mxGeometry height="60" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-9" parent="CVAronCB6-8jnzB8OmNM-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Видеоматериалы&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-10" connectable="0" parent="1" style="group;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-11" parent="CVAronCB6-8jnzB8OmNM-10" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;swimlaneLine=1;verticalAlign=middle;textDirection=vertical-lr;" value="D4" vertex="1">
+          <mxGeometry height="60" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-12" parent="CVAronCB6-8jnzB8OmNM-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Тексты и ноты&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-13" connectable="0" parent="1" style="group;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-190" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-14" parent="CVAronCB6-8jnzB8OmNM-13" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;swimlaneLine=1;verticalAlign=middle;textDirection=vertical-lr;" value="D6" vertex="1">
+          <mxGeometry height="60" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-15" parent="CVAronCB6-8jnzB8OmNM-13" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Параметры скачивания&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FFB570;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Музыкант&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-710" y="-70" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FFB570;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Слушатель&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-710" y="-330" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FFB570;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Soundcloud&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-710" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-22" connectable="0" parent="1" style="group;rounded=1;glass=0;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="-130" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-23" parent="CVAronCB6-8jnzB8OmNM-22" style="swimlane;whiteSpace=wrap;html=1;rounded=1;" value="1" vertex="1">
+          <mxGeometry height="120" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-24" parent="CVAronCB6-8jnzB8OmNM-22" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Управление профилем&lt;/font&gt;" vertex="1">
+          <mxGeometry height="108" width="200" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-25" connectable="0" parent="1" style="group;rounded=1;glass=0;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="-130" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-26" parent="CVAronCB6-8jnzB8OmNM-25" style="swimlane;whiteSpace=wrap;html=1;rounded=1;" value="2" vertex="1">
+          <mxGeometry height="120" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-27" parent="CVAronCB6-8jnzB8OmNM-25" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Загрузка и публикация&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;контента&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108" width="200" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-28" connectable="0" parent="1" style="group;rounded=1;glass=0;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="-430" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-29" parent="CVAronCB6-8jnzB8OmNM-28" style="swimlane;whiteSpace=wrap;html=1;rounded=1;" value="3" vertex="1">
+          <mxGeometry height="120" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-30" parent="CVAronCB6-8jnzB8OmNM-28" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Настройка параметров&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;скачивания&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108" width="200" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-31" connectable="0" parent="1" style="group;rounded=1;glass=0;fillColor=#FFB570;" value="" vertex="1">
+          <mxGeometry height="120" width="200" x="380" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-32" parent="CVAronCB6-8jnzB8OmNM-31" style="swimlane;whiteSpace=wrap;html=1;rounded=1;" value="7" vertex="1">
+          <mxGeometry height="120" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-33" parent="CVAronCB6-8jnzB8OmNM-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Интеграция с Souncloud&lt;/font&gt;" vertex="1">
+          <mxGeometry height="108" width="200" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-39" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-24" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-2" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;span class=&quot;&quot;&gt;запись пользователя&lt;/span&gt;&lt;br&gt;&lt;/font&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.519" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-210" y="50" as="sourcePoint" />
+            <mxPoint x="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-40" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-3" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-24" value="&#xa;&lt;span class=&quot;&quot;&gt;данные учётной записи&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.122" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="300" y="-200" as="sourcePoint" />
+            <mxPoint x="580" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-43" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-24" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelPosition=left;verticalLabelPosition=middle;" target="CVAronCB6-8jnzB8OmNM-26" value="&#xa;&lt;span class=&quot;&quot;&gt;ID пользователя&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="0.5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-60" y="-80" as="sourcePoint" />
+            <mxPoint x="220" y="-130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-45" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-19" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-24" value="&#xa;&lt;span class=&quot;&quot;&gt;регистрационные данные, настройки профиля&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-650" y="-180" />
+              <mxPoint x="-160" y="-180" />
+              <mxPoint x="-160" y="-217" />
+            </Array>
+            <mxPoint x="-20" y="50" as="sourcePoint" />
+            <mxPoint x="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-46" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-20" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-24" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;span class=&quot;&quot;&gt;регистрационные данные&lt;/span&gt;&lt;br&gt;&lt;/font&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0476" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-560" y="-300" />
+              <mxPoint x="-560" y="-360" />
+              <mxPoint x="-160" y="-360" />
+              <mxPoint x="-160" y="-271" />
+            </Array>
+            <mxPoint x="-180" y="-90" as="sourcePoint" />
+            <mxPoint x="100" y="-140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-47" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-23" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-20" value="&#xa;&lt;span class=&quot;&quot;&gt;статус операции&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-80" y="-410" />
+              <mxPoint x="-650" y="-410" />
+            </Array>
+            <mxPoint x="120" y="-210" as="sourcePoint" />
+            <mxPoint x="400" y="-260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-48" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-24" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-19" value="&#xa;&lt;span class=&quot;&quot;&gt;статус операции&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-680" y="-243.94" />
+            </Array>
+            <mxPoint x="240" y="-80" as="sourcePoint" />
+            <mxPoint x="520" y="-130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-49" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-19" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-27" value="&#xa;&lt;span class=&quot;&quot;&gt;аудио, видео, тексты, ноты&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-260" y="30" as="sourcePoint" />
+            <mxPoint x="20" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-50" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-27" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelPosition=left;verticalLabelPosition=middle;" target="CVAronCB6-8jnzB8OmNM-5" value="&#xa;&lt;span class=&quot;&quot;&gt;аудиозапись&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0215" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="140" y="-80" as="sourcePoint" />
+            <mxPoint x="420" y="-130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-51" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-27" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelPosition=left;verticalLabelPosition=middle;" target="CVAronCB6-8jnzB8OmNM-8" value="&#xa;&lt;span class=&quot;&quot;&gt;видеоматериал&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="130" y="-40" as="sourcePoint" />
+            <mxPoint x="410" y="-90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-52" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-27" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-11" value="&#xa;&lt;span class=&quot;&quot;&gt;текст, ноты&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="-57" />
+              <mxPoint x="150" y="69.94" />
+              <mxPoint x="480" y="69.94" />
+              <mxPoint x="480" y="145" />
+            </Array>
+            <mxPoint x="220" y="-50" as="sourcePoint" />
+            <mxPoint x="500" y="-100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-58" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-27" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.006;entryY=0.389;entryDx=0;entryDy=0;entryPerimeter=0;" target="CVAronCB6-8jnzB8OmNM-19" value="&#xa;&lt;span class=&quot;&quot;&gt;статус публикации&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="0.439" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-220" y="-10" as="sourcePoint" />
+            <mxPoint x="60" y="-60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-59" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-3" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-27" value="&#xa;&lt;span class=&quot;&quot;&gt;данные пользователя&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="685.06" y="-209.94" />
+              <mxPoint x="415.05999999999995" y="-209.94" />
+              <mxPoint x="110" y="-209" />
+              <mxPoint x="110" y="-137.94" />
+            </Array>
+            <mxPoint x="570" y="-220" as="sourcePoint" />
+            <mxPoint x="850" y="-270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-61" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-19" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelPosition=right;verticalLabelPosition=middle;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="CVAronCB6-8jnzB8OmNM-30" value="&lt;br&gt;&lt;span class=&quot;&quot;&gt;параметры скачивания&lt;/span&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(цена, лицензия, форматы)&lt;/span&gt;&lt;/div&gt;&lt;br&gt;&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.1059" y="70" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="-620" y="120.06" />
+              <mxPoint x="-510" y="120.06" />
+              <mxPoint x="-510" y="216.05999999999995" />
+            </Array>
+            <mxPoint x="-620" y="30" as="sourcePoint" />
+            <mxPoint x="-90" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-62" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-27" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-29" value="&#xa;&lt;span class=&quot;&quot;&gt;ID контента&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="0.5577" y="50" as="geometry">
+            <mxPoint y="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="-330" y="-57" />
+            </Array>
+            <mxPoint x="-180" y="40" as="sourcePoint" />
+            <mxPoint x="100" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-63" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-27" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.339;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;" target="CVAronCB6-8jnzB8OmNM-32" value="&#xa;&lt;span class=&quot;&quot;&gt;запрос на публикацию&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="130.06" />
+              <mxPoint x="447.76" y="130.06" />
+            </Array>
+            <mxPoint x="90" y="100" as="sourcePoint" />
+            <mxPoint x="370" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-64" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-32" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-27" value="&#xa;&lt;span class=&quot;&quot;&gt;результат публикации&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="200.05999999999995" />
+              <mxPoint x="-30" y="200.05999999999995" />
+            </Array>
+            <mxPoint x="370" y="270" as="sourcePoint" />
+            <mxPoint x="650" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-65" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-30" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-15" value="&#xa;&lt;span class=&quot;&quot;&gt;параметры скачивания&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-660" y="30" as="sourcePoint" />
+            <mxPoint x="-380" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-66" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-14" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-30" value="&#xa;&lt;span class=&quot;&quot;&gt;текущие параметры&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.182" y="20" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <mxPoint x="-120" y="140" as="sourcePoint" />
+            <mxPoint x="160" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-67" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-30" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-19" value="&#xa;&lt;span class=&quot;&quot;&gt;статус настройки&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="0.5349" y="70" as="geometry">
+            <mxPoint y="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="-540" y="243" />
+              <mxPoint x="-540" y="150.06" />
+              <mxPoint x="-650" y="150.06" />
+            </Array>
+            <mxPoint x="-380" y="370" as="sourcePoint" />
+            <mxPoint x="-100" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-69" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-21" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-33" value="&#xa;&lt;span class=&quot;&quot;&gt;статус публикации, ссылка на трек&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-620" y="370.05999999999995" />
+              <mxPoint x="320" y="370.05999999999995" />
+              <mxPoint x="320" y="333" />
+            </Array>
+            <mxPoint x="30" y="420" as="sourcePoint" />
+            <mxPoint x="310" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CVAronCB6-8jnzB8OmNM-70" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-33" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="CVAronCB6-8jnzB8OmNM-21" value="&#xa;&lt;span class=&quot;&quot;&gt;публикация трека, метаданные&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="420.05999999999995" />
+              <mxPoint x="-650" y="420.05999999999995" />
+            </Array>
+            <mxPoint x="-400" y="-220" as="sourcePoint" />
+            <mxPoint x="-120" y="-270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fW65z8egZIn-2iw4yX7m-1" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-9" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=15;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.424;entryDx=0;entryDy=0;entryPerimeter=0;" target="CVAronCB6-8jnzB8OmNM-27" value="отчёт об успехе записи">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4644" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="640" y="-30" />
+              <mxPoint x="360" y="-30" />
+              <mxPoint x="360" y="-92.2" />
+            </Array>
+            <mxPoint x="380" y="-30" as="sourcePoint" />
+            <mxPoint x="430" y="-80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fW65z8egZIn-2iw4yX7m-2" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-6" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.999;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=0;" target="CVAronCB6-8jnzB8OmNM-27" value="&#xa;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;отчёт об успехе записи&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4393" y="18" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="340" y="-10" as="sourcePoint" />
+            <mxPoint x="390" y="-60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fW65z8egZIn-2iw4yX7m-5" edge="1" parent="1" source="CVAronCB6-8jnzB8OmNM-11" style="endArrow=classic;html=1;rounded=1;strokeColor=light-dark(#000000,#000000);align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1.002;entryY=0.885;entryDx=0;entryDy=0;entryPerimeter=0;" target="CVAronCB6-8jnzB8OmNM-27" value="&#xa;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;отчёт об успехе записи&lt;/span&gt;&#xa;&#xa;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0399" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="460" y="175" />
+              <mxPoint x="460" y="100" />
+              <mxPoint x="120" y="100" />
+              <mxPoint x="120" y="-42.4" />
+            </Array>
+            <mxPoint x="370" y="120" as="sourcePoint" />
+            <mxPoint x="420" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
