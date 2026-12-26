@@ -10,9 +10,7 @@
 
 ## Редактируемый исходник
 
-- [use-case-main.drawio](diagrams/source/use-case-main.drawio) — многостраничный исходник диаграмм вариантов использования (4 страницы): слушатель, детализация покупки альбома, варианты получения издания и модератор.
-
-Исходник можно открыть и редактировать в [diagrams.net](https://app.diagrams.net/).
+- [use-case-main.drawio](diagrams/source/use-case-main.drawio)
 
 ## Изображения
 
